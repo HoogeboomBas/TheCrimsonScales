@@ -7,7 +7,7 @@ public class WeakenedWill : HierophantLevelUpCardModel<WeakenedWill.CardTop, Wea
 	public override string Name => "Weakened Will";
 	public override int Level => 2;
 	public override int Initiative => 17;
-	protected override int AtlasIndex => 15 - 0;
+	protected override int AtlasIndex => 0;
 
 	public class CardTop : HierophantCardSide
 	{

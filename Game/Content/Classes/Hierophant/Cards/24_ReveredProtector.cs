@@ -8,7 +8,7 @@ public class ReveredProtector : HierophantLevelUpCardModel<ReveredProtector.Card
 	public override string Name => "Revered Protector";
 	public override int Level => 7;
 	public override int Initiative => 15;
-	protected override int AtlasIndex => 15 - 10;
+	protected override int AtlasIndex => 10;
 
 	public class CardTop : HierophantCardSide
 	{

@@ -8,7 +8,7 @@ public class SpiritualGains : HierophantLevelUpCardModel<SpiritualGains.CardTop,
 	public override string Name => "Spiritual Gains";
 	public override int Level => 5;
 	public override int Initiative => 94;
-	protected override int AtlasIndex => 15 - 7;
+	protected override int AtlasIndex => 7;
 
 	public class CardTop : HierophantCardSide
 	{

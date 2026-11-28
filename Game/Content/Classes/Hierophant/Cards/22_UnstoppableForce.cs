@@ -8,7 +8,7 @@ public class UnstoppableForce : HierophantLevelUpCardModel<UnstoppableForce.Card
 	public override string Name => "Unstoppable Force";
 	public override int Level => 6;
 	public override int Initiative => 21;
-	protected override int AtlasIndex => 15 - 8;
+	protected override int AtlasIndex => 8;
 
 	public class CardTop : HierophantCardSide
 	{

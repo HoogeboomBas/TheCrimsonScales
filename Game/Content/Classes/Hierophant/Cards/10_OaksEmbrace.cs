@@ -8,7 +8,7 @@ public class OaksEmbrace : HierophantCardModel<OaksEmbrace.CardTop, OaksEmbrace.
 	public override string Name => "Oak's Embrace";
 	public override int Level => 1;
 	public override int Initiative => 84;
-	protected override int AtlasIndex => 13 - 10;
+	protected override int AtlasIndex => 10;
 
 	public class CardTop : HierophantCardSide
 	{

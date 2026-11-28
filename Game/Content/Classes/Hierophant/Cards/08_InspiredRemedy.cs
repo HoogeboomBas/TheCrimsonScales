@@ -7,7 +7,7 @@ public class InspiredRemedy : HierophantCardModel<InspiredRemedy.CardTop, Inspir
 	public override string Name => "Inspired Remedy";
 	public override int Level => 1;
 	public override int Initiative => 76;
-	protected override int AtlasIndex => 13 - 8;
+	protected override int AtlasIndex => 8;
 
 	public class CardTop : HierophantCardSide
 	{

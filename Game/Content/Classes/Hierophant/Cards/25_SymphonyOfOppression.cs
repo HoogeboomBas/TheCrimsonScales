@@ -6,7 +6,7 @@ public class SymphonyOfOppression : HierophantLevelUpCardModel<SymphonyOfOppress
 	public override string Name => "Symphony of Oppression";
 	public override int Level => 7;
 	public override int Initiative => 86;
-	protected override int AtlasIndex => 15 - 11;
+	protected override int AtlasIndex => 11;
 
 	public class CardTop : HierophantCardSide
 	{

@@ -8,7 +8,7 @@ public class DevoutAssistance : HierophantLevelUpCardModel<DevoutAssistance.Card
 	public override string Name => "Devout Assistance";
 	public override int Level => 5;
 	public override int Initiative => 37;
-	protected override int AtlasIndex => 15 - 6;
+	protected override int AtlasIndex => 6;
 
 	public class CardTop : HierophantCardSide
 	{

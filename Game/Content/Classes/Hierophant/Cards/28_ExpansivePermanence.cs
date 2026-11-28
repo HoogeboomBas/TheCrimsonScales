@@ -6,7 +6,7 @@ public class ExpansivePermanence : HierophantLevelUpCardModel<ExpansivePermanenc
 	public override string Name => "Expansive Permanence";
 	public override int Level => 9;
 	public override int Initiative => 09;
-	protected override int AtlasIndex => 15 - 14;
+	protected override int AtlasIndex => 14;
 
 	public class CardTop : HierophantCardSide
 	{

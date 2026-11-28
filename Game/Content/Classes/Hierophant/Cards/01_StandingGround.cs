@@ -8,7 +8,7 @@ public class StandingGround : HierophantCardModel<StandingGround.CardTop, Standi
 	public override string Name => "Standing Ground";
 	public override int Level => 1;
 	public override int Initiative => 22;
-	protected override int AtlasIndex => 13 - 1;
+	protected override int AtlasIndex => 1;
 
 	public class CardTop : HierophantCardSide
 	{
@@ -79,13 +79,13 @@ public class StandingGround : HierophantCardModel<StandingGround.CardTop, Standi
 				})
 				.WithConditionalAbilityCheck(async state =>
 				{
-						await GDTask.CompletedTask;
+					await GDTask.CompletedTask;
 
-						AttackAbility.State attackAbilityState = state.ActionState.GetAbilityState<AttackAbility.State>(0);
+					AttackAbility.State attackAbilityState = state.ActionState.GetAbilityState<AttackAbility.State>(0);
 
-						return attackAbilityState.Performed && attackAbilityState.UniqueTargetedFigures
-							.SelectMany(attackedFigure => RangeHelper.GetFiguresInRange(attackedFigure.Hex, 1))
-							.Any(figure => figure.AlliedWith(state.Performer) && AbilityCmd.CanConsumeElement(Element.Earth, figure));
+					return attackAbilityState.Performed && attackAbilityState.UniqueTargetedFigures
+						.SelectMany(attackedFigure => RangeHelper.GetFiguresInRange(attackedFigure.Hex, 1))
+						.Any(figure => figure.AlliedWith(state.Performer) && AbilityCmd.CanConsumeElement(Element.Earth, figure));
 				})
 				.Build())
 		];

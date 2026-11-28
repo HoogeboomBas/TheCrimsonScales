@@ -7,7 +7,7 @@ public class BeaconOfHope : HierophantLevelUpCardModel<BeaconOfHope.CardTop, Bea
 	public override string Name => "Beacon of Hope";
 	public override int Level => 4;
 	public override int Initiative => 82;
-	protected override int AtlasIndex => 15 - 5;
+	protected override int AtlasIndex => 5;
 
 	public class CardTop : HierophantCardSide
 	{

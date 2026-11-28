@@ -7,7 +7,7 @@ public class BringerOfMiracles : HierophantLevelUpCardModel<BringerOfMiracles.Ca
 	public override string Name => "Bringer of Miracles";
 	public override int Level => 9;
 	public override int Initiative => 36;
-	protected override int AtlasIndex => 15 - 15;
+	protected override int AtlasIndex => 15;
 
 	public class CardTop : HierophantCardSide
 	{

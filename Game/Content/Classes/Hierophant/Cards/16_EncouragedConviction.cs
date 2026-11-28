@@ -6,7 +6,7 @@ public class EncouragedConviction : HierophantLevelUpCardModel<EncouragedConvict
 	public override string Name => "Encouraged Conviction";
 	public override int Level => 3;
 	public override int Initiative => 14;
-	protected override int AtlasIndex => 15 - 2;
+	protected override int AtlasIndex => 2;
 
 	public class CardTop : HierophantCardSide
 	{

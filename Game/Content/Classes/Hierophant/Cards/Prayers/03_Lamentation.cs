@@ -4,7 +4,7 @@ using Fractural.Tasks;
 public class Lamentation : HierophantPrayerCardModel<Lamentation.CardTopBottom, Lamentation.CardTopBottom>
 {
 	public override string Name => "Lamentation";
-	protected override int AtlasIndex => 7 - 3;
+	protected override int AtlasIndex => 3;
 
 	public class CardTopBottom : HierophantPrayerCardSide
 	{

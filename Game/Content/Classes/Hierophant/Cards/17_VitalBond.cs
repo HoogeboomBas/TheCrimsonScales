@@ -7,7 +7,7 @@ public class VitalBond : HierophantLevelUpCardModel<VitalBond.CardTop, VitalBond
 	public override string Name => "Vital Bond";
 	public override int Level => 3;
 	public override int Initiative => 48;
-	protected override int AtlasIndex => 15 - 3;
+	protected override int AtlasIndex => 3;
 
 	public class CardTop : HierophantCardSide
 	{
@@ -48,7 +48,7 @@ public class VitalBond : HierophantLevelUpCardModel<VitalBond.CardTop, VitalBond
 						AttackAbility.State attackAbilityState = state.ActionState.GetAbilityState<AttackAbility.State>(0);
 						return attackAbilityState.Performed && attackAbilityState.UniqueTargetedFigures.Count == 2 &&
 						       attackAbilityState.UniqueTargetedFigures.TrueForAll(figure => !figure.IsDead) &&
-							   AbilityCmd.CanSwap(state, attackAbilityState.UniqueTargetedFigures[0], attackAbilityState.UniqueTargetedFigures[1]);
+						       AbilityCmd.CanSwap(state, attackAbilityState.UniqueTargetedFigures[0], attackAbilityState.UniqueTargetedFigures[1]);
 					}
 				)
 				.Build())

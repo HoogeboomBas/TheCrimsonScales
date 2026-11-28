@@ -7,7 +7,7 @@ public class RighteousAtonement : HierophantLevelUpCardModel<RighteousAtonement.
 	public override string Name => "Righteous Atonement";
 	public override int Level => 8;
 	public override int Initiative => 20;
-	protected override int AtlasIndex => 15 - 12;
+	protected override int AtlasIndex => 12;
 
 	public class CardTop : HierophantCardSide
 	{

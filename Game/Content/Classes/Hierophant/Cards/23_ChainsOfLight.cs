@@ -8,7 +8,7 @@ public class ChainsOfLight : HierophantLevelUpCardModel<ChainsOfLight.CardTop, C
 	public override string Name => "Chains of Light";
 	public override int Level => 6;
 	public override int Initiative => 31;
-	protected override int AtlasIndex => 15 - 9;
+	protected override int AtlasIndex => 9;
 
 	public class CardTop : HierophantCardSide
 	{

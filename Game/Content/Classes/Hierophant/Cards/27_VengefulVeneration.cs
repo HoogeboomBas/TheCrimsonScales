@@ -8,7 +8,7 @@ public class VengefulVeneration : HierophantLevelUpCardModel<VengefulVeneration.
 	public override string Name => "Vengeful Veneration";
 	public override int Level => 8;
 	public override int Initiative => 78;
-	protected override int AtlasIndex => 15 - 13;
+	protected override int AtlasIndex => 13;
 
 	public class CardTop : HierophantCardSide
 	{

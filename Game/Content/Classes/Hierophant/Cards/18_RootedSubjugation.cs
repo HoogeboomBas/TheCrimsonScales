@@ -8,7 +8,7 @@ public class RootedSubjugation : HierophantLevelUpCardModel<RootedSubjugation.Ca
 	public override string Name => "Rooted Subjugation";
 	public override int Level => 4;
 	public override int Initiative => 30;
-	protected override int AtlasIndex => 15 - 4;
+	protected override int AtlasIndex => 4;
 
 	public class CardTop : HierophantCardSide
 	{

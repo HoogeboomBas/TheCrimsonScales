@@ -5,7 +5,7 @@ using Godot;
 public class Salvation : HierophantPrayerCardModel<Salvation.CardTop, Salvation.CardBottom>
 {
 	public override string Name => "Salvation";
-	protected override int AtlasIndex => 7 - 7;
+	protected override int AtlasIndex => 7;
 
 	public class CardTop : HierophantPrayerCardSide
 	{
